@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/style/style.css">
+  <title>Kipas Performance</title>
+</head>
+
+<!-- Navbar -->
+<body class="text-white" style="font-family: 'Inter', sans-serif;">
+  <nav class="bg-black py-4 shadow-md shadow-red-600">
+    <div class="container mx-auto px-4 flex items-center justify-between">
+      <div>
+        <img src="/IMG/20240311_185651(1).png" alt="Kipas Performance" class="h-12">
+      </div>
+      <ul class="hidden md:flex space-x-6 text-sm">
+        <li><a href="Login.html" class="hover:text-red-500 font-bold text-lg">ACCESSORIES</a></li>
+        <li><a href="Login.html" class="hover:text-red-500 font-bold text-lg">ECU</a></li>
+        <li><a href="Login.html" class="hover:text-red-500 font-bold text-lg">EXHAUST</a></li>
+        <li><a href="Login.html" class="hover:text-red-500 font-bold text-lg">SUSPENSION</a></li>
+        <li><a href="Login.html" class="hover:text-red-500 font-bold text-lg">INTERNAL</a></li>
+        <li><a href="Login.html" class="hover:text-red-500 font-bold text-lg">FUEL SYSTEM</a></li>
+      </ul>
+      <div class="flex items-center space-x-4">
+        <a href="Login.html" class="hover:text-red-500">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+            <g fill="none" stroke="currentColor" stroke-width="2">
+              <path stroke-linejoin="round" d="M4 18a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z"/>
+              <circle cx="12" cy="7" r="3"/>
+            </g>
+          </svg>
+        </a>
+        <a href="#" class="hover:text-red-500">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" d="M17 18a2 2 0 0 1 2 2a2 2 0 0 1-2 2a2 2 0 0 1-2-2c0-1.11.89-2 2-2M1 2h3.27l.94 2H20a1 1 0 0 1 1 1c0 .17-.05.34-.12.5l-3.58 6.47c-.34.61-1 1.03-1.75 1.03H8.1l-.9 1.63l-.03.12a.25.25 0 0 0 .25.25H19v2H7a2 2 0 0 1-2-2c0-.35.09-.68.24-.96l1.36-2.45L3 4H1zm6 16a2 2 0 0 1 2 2a2 2 0 0 1-2 2a2 2 0 0 1-2-2c0-1.11.89-2 2-2m9-7l2.78-5H6.14l2.36 5z"/></svg>
+        </a>
+        <input type="text" placeholder="Search" class="hidden md:block bg-gray-800 text-white text-sm px-2 py-1 rounded focus:outline-none focus:ring-2 focus:ring-yellow-400">
+      </div>
+    </div>
+  </nav>
+
+  <!-- Slider -->
+  <div class="relative">
+    <div class="overflow-hidden relative h-429">
+      <div id="slider" class="flex transition-transform duration-500">
+        <img src="/IMG/aem_heroslider_digitaldash (1).webp" alt="Slide 1" class="w-full object-cover">
+        <img src="/IMG/desktop-aem_heroslider_gauges.webp" alt="Slide 2" class="w-full object-cover">
+      </div>
+    </div>
+    <button id="prevBtn" class="absolute top-1/2 left-4 transform -translate-y-1/2 bg-gray-700 text-white p-2 rounded-full shadow hover:bg-gray-500">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M15 18l-6-6l6-6"/>
+      </svg>
+    </button>
+    <button id="nextBtn" class="absolute top-1/2 right-4 transform -translate-y-1/2 bg-gray-700 text-white p-2 rounded-full shadow hover:bg-gray-500">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M9 18l6-6l-6-6"/>
+      </svg>
+    </button>
+  </div>
+
+<!-- Accessories -->
+<section class="container mx-auto mt-8 px-4">
+  <div class="flex items-center justify-between mb-4">
+      <h2 class="text-black font-bold text-lg">
+          <span class="text-red-500">|</span> Accessories
+      </h2>
+      <a href="#" class="text-red-500 hover:underline flex items-center">
+          Shop All
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="ml-1" viewBox="0 0 16 16">
+              <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h12.793l-3.147-3.146a.5.5 0 1 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L14.293 8.5H1.5A.5.5 0 0 1 1 8z"/>
+          </svg>
+      </a>
+  </div>
+  <div class="grid grid-cols-2 md:grid-cols-5 gap-6 p-6">
+      <div class="bg-neutral-200 rounded-lg shadow-lg px-6 py-8 text-center transform transition-transform duration-300 hover:scale-105 hover:transition-all ease-in-out">
+          <img src="/IMG/30-0309-HEADER-IMAGE.webp" alt="Gauges" class="mx-auto h-24">
+          <p class="mt-4 font-bold text-black">Gauges</p>
+      </div>
+      <div class="bg-neutral-200 rounded-lg shadow-lg px-6 py-8 text-center transform transition-transform duration-300 hover:scale-105 hover:transition-all ease-in-out">
+          <img src="/IMG/transparent_image.png" alt="Lamps" class="mx-auto h-24">
+          <p class="mt-4 font-bold text-black">Lamps</p>
+      </div>
+      <div class="bg-neutral-200 rounded-lg shadow-lg px-6 py-8 text-center transform transition-transform duration-300 hover:scale-105 hover:transition-all ease-in-out">
+          <img src="/IMG/hero.png" alt="Dashcam" class="mx-auto h-24">
+          <p class="mt-4 font-bold text-black">Dashcam</p>
+      </div>
+      <div class="bg-neutral-200 rounded-lg shadow-lg px-6 py-8 text-center transform transition-transform duration-300 hover:scale-105 hover:transition-all ease-in-out">
+          <img src="/IMG/1393076.png" alt="Roof Box" class="mx-auto h-24">
+          <p class="mt-4 font-bold text-black">Roof Box</p>
+      </div>
+      <div class="bg-neutral-200 rounded-lg shadow-lg px-6 py-8 text-center transform transition-transform duration-300 hover:scale-105 hover:transition-all ease-in-out">
+          <img src="/IMG/nardi_5012_39_3000.webp" alt="Steering Wheel" class="mx-auto h-24">
+          <p class="mt-4 font-bold text-black">Steering Wheel</p>
+      </div>
+  </div>
+</section>
+    
+  
+    <img src="/IMG/Screenshot 2025-04-30 092754.png" alt="Slide 1" class="w-1920 object-cover mt-20 mb-20">
+
+
+    <!-- Internal -->
+    <section class="container mx-auto mt-8 px-4">
+      <div class="flex items-center justify-between mb-4">
+        <h2 class="text-black font-bold text-lg">
+          <span class="text-red-500">|</span> Internal
+        </h2>
+        <a href="#" class="text-red-500 hover:underline flex items-center">
+          Shop All
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="ml-1" viewBox="0 0 16 16">
+            <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h12.793l-3.147-3.146a.5.5 0 1 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L14.293 8.5H1.5A.5.5 0 0 1 1 8z"/>
+          </svg>
+        </a>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-5 gap-6 p-6">
+        <div class="bg-neutral-200 rounded-lg shadow-lg px-6 py-8 text-center transform transition-transform duration-300 hover:scale-105 hover:transition-all ease-in-out">
+          <img src="/IMG/s-s-110cvo-hi-comp-piston-kit-std.jpg" alt="Gauges" class="mx-auto h-24">
+          <p class="mt-4 font-bold text-black">Piston</p>
+        </div>
+        <div class="bg-neutral-200 rounded-lg shadow-lg px-6 py-8 text-center transform transition-transform duration-300 hover:scale-105 hover:transition-all ease-in-out">
+          <img src="/IMG/imageonline-co-transparentimage.png" alt="Lamps" class="mx-auto h-24">
+          <p class="mt-4 font-bold text-black">Camshaft</p>
+        </div>
+        <div class="bg-neutral-200 rounded-lg shadow-lg px-6 py-8 text-center transform transition-transform duration-300 hover:scale-105 hover:transition-all ease-in-out">
+          <img src="/IMG/bosch-iridium-spark-plug-blzd7wrd9ok6b7n0.png" alt="Dashcam" class="mx-auto h-24">
+          <p class="mt-4 font-bold text-black">Spark Plugs</p>
+        </div>
+        <div class="bg-neutral-200 rounded-lg shadow-lg px-6 py-8 text-center transform transition-transform duration-300 hover:scale-105 hover:transition-all ease-in-out">
+          <img src="/IMG/1668550389.webp" alt="Roof Box" class="mx-auto h-24">
+          <p class="mt-4 font-bold text-black">Forced Induction</p>
+        </div>
+        <div class="bg-neutral-200 rounded-lg shadow-lg px-6 py-8 text-center transform transition-transform duration-300 hover:scale-105 hover:transition-all ease-in-out">
+          <img src="/IMG/191405_49c9cd8780c942a7b92617888e1b658b~mv2.avif" alt="Steering Wheel" class="mx-auto h-24">
+          <p class="mt-4 font-bold text-black">Wiring</p>
+        </div>
+      </div>
+  </section>
+
+  <img src="/IMG/s-l1200.jpg" alt="Slide 1" class="w-full h-1080 object-cover mt-20 mb-20">
+
+  <!-- Popular Categories -->
+  <h2 class="text-lg font-bold text-black mb-4 ml-20">
+    <span class="text-red-500">|</span> Popular Categories
+  </h2>
+
+  <!-- Cards -->
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+    <!-- Card 1 -->
+    <div class="bg-white shadow-lg rounded-lg overflow-hidden">
+      <div class="relative">
+        <img src="/IMG/Unichip-X-and-x-connect.webp" alt="Product 1" class="w-full h-full mb-5 object-cover">
+      </div>
+      <div class="p-4 text-center bg-neutral-200">
+        <h3 class="font-semibold text-black">Dastek Unichip Q</h3>
+        <p class="text-sm text-gray-700">For Honda L15 Family</p>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="bg-white shadow-lg rounded-lg overflow-hidden">
+      <div class="relative">
+        <img src="/IMG/bosch-fuel-injectors-500x500.webp" alt="Product 2" class="w-full h-full mb-3 mt-4 object-cover">
+      </div>
+      <div class="p-4 text-center bg-neutral-200">
+        <h3 class="font-semibold text-black">Performance Nozzle</h3>
+        <p class="text-sm text-gray-700">For "Cumi Darat" Guy</p>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="bg-white shadow-lg rounded-lg overflow-hidden">
+      <div class="relative">
+        <img src="/IMG/TRB-KIT-RB25-S13-TOP-GT35-AI-IC-650x650.png" alt="Product 3" class="w-full h-full mb-4 mt-3 object-cover">
+      </div>
+      <div class="p-4 text-center bg-neutral-200">
+        <h3 class="font-semibold text-black">Greddy Turbo Kit</h3>
+        <p class="text-sm text-gray-700">For All Diesel</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="bg-black text-white py-8 w-full mt-20">
+  <div class="px-4">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center md:text-left">
+      <div>
+        <h3 class="font-bold text-lg mb-2">ABOUT</h3>
+        <ul class="space-y-1 text-sm">
+          <li><a href="#" class="hover:underline text-gray-400">Terms of Use</a></li>
+          <li><a href="#" class="hover:underline text-gray-400">Privacy Policy</a></li>
+          <li><a href="#" class="hover:underline text-gray-400">Dealer Network</a></li>
+          <li><a href="#" class="hover:underline text-gray-400">About Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="font-bold text-lg mb-2">HELP</h3>
+        <ul class="space-y-1 text-sm">
+          <li><a href="#" class="hover:underline text-gray-400">Help Center</a></li>
+          <li><a href="#" class="hover:underline text-gray-400">Shipping</a></li>
+          <li><a href="#" class="hover:underline text-gray-400">Warranty</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="font-bold text-lg mb-2">CONTACT US</h3>
+        <p class="text-sm">0852 kapan kapan kita berdua</p>
+        <p class="text-sm text-gray-400">Monday - Friday</p>
+      </div>
+    </div>
+    <div class="mt-8 text-center text-xs text-gray-400">
+      ©2025 KIPAS WORKSHOP. ALL RIGHTS RESERVED.
+    </div>
+  </div>
+</footer>
+  <script>
+    const slider = document.getElementById('slider');
+    const prevBtn = document.getElementById('prevBtn');
+    const nextBtn = document.getElementById('nextBtn');
+    let currentIndex = 0;
+
+    prevBtn.addEventListener('click', () => {
+      currentIndex = (currentIndex === 0) ? 1 : 0;
+      slider.style.transform = `translateX(-${currentIndex * 100}%)`;
+    });
+
+    nextBtn.addEventListener('click', () => {
+      currentIndex = (currentIndex === 1) ? 0 : 1;
+      slider.style.transform = `translateX(-${currentIndex * 100}%)`;
+    });
+  </script>
+</body>
+</html>

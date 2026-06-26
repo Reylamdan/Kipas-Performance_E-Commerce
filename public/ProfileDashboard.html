@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="/style/style.css">
+    <title>Profile - Kipas Performance</title>
+</head>
+<body class="text-white" style="font-family: 'Inter', sans-serif;">
+    <!-- Navbar -->
+    <nav class="bg-black py-4 shadow-md shadow-red-600">
+        <div class="container mx-auto px-4 flex items-center justify-between">
+          <div>
+            <img src="/IMG/20240311_185651(1).png" alt="Kipas Performance" class="h-12">
+          </div>
+          <ul class="hidden md:flex space-x-6 text-sm relative">
+            <li class="relative">
+              <a href="#" class="hover:text-red-500 font-bold text-lg">ACCESSORIES</a>
+            </li>
+            <li class="group relative z-50">
+              <button id="ecuMenuButton" class="hover:text-red-500 font-bold text-lg relative">
+                ECU
+              </button>
+              <div id="ecuDropdown" class="hidden absolute top-full left-0 bg-white text-black mt-2 rounded shadow-lg w-56 z-50 opacity-0 transform scale-95 transition-all duration-300 ease-in-out">
+                <ul class="text-sm">
+                  <li class="px-4 py-2 hover:bg-gray-100">
+                    <a href="#" class="flex items-center space-x-2">
+                      <img src="/IMG/mack_engine_control_module_ecm_oem_85020663_-_1.png" alt="OEM Tune" class="h-8 w-8">
+                      <span>OEM Tune</span>
+                    </a>
+                  </li>
+                  <li class="px-4 py-2 hover:bg-gray-100">
+                    <a href="#" class="flex items-center space-x-2">
+                      <img src="/IMG/Performance._Economy._Security._1.png" alt="Piggyback" class="h-8 w-8">
+                      <span>Piggyback</span>
+                    </a>
+                  </li>
+                  <li class="px-4 py-2 hover:bg-gray-100">
+                    <a href="#" class="flex items-center space-x-2">
+                      <img src="/IMG/EMUPro_8_www-768x460__72058.webp" alt="Standalone" class="h-8 w-8">
+                      <span>Standalone</span>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </li>
+      
+            <li><a href="#" class="hover:text-red-500 font-bold text-lg">EXHAUST</a></li>
+            <li><a href="#" class="hover:text-red-500 font-bold text-lg">SUSPENSION</a></li>
+            <li><a href="#" class="hover:text-red-500 font-bold text-lg">INTERNAL</a></li>
+            <li><a href="#" class="hover:text-red-500 font-bold text-lg">FUEL SYSTEM</a></li>
+          </ul>
+          <div class="flex items-center space-x-4">
+            <a href="ProfileDashboard.html" class="size-8">
+              <img src="/IMG/WhatsApp Image 2025-01-24 at 11.29.47_703e02c3.png" alt="">
+            </a>
+            <a href="Search" class="hover:text-red-500">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" d="M17 18a2 2 0 0 1 2 2a2 2 0 0 1-2 2a2 2 0 0 1-2-2c0-1.11.89-2 2-2M1 2h3.27l.94 2H20a1 1 0 0 1 1 1c0 .17-.05.34-.12.5l-3.58 6.47c-.34.61-1 1.03-1.75 1.03H8.1l-.9 1.63l-.03.12a.25.25 0 0 0 .25.25H19v2H7a2 2 0 0 1-2-2c0-.35.09-.68.24-.96l1.36-2.45L3 4H1zm6 16a2 2 0 0 1 2 2a2 2 0 0 1-2 2a2 2 0 0 1-2-2c0-1.11.89-2 2-2m9-7l2.78-5H6.14l2.36 5z"/></svg>
+            </a>
+            <input id="Search" type="text" placeholder="Search" class="hidden md:block bg-gray-800 text-white text-sm px-2 py-1 rounded focus:outline-none focus:ring-2 focus:ring-yellow-400">
+          </div>
+        </div>
+      </nav>
+
+    <a href="Home.html" class="text-red-500 text-lg flex items-center p-7">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+        </svg>
+        Back
+      </a>
+
+    <!-- Main Content -->
+    <div class="container mx-auto p-6">
+        <header class="mb-6">
+            <h1 class="text-5xl font-bold text-gray-950">MY ACCOUNT</h1>
+            <div class="">
+                <p class="text-lg text-gray-500 mt-4">Reyhan Alam Ramadhan</p>
+                <p class="text-gray-500 text-lg mt-1">reyhanalamramadhan3@gmail.com</p>
+                <p class="text-red-500 text-lg mt-1">
+                    Not Verified
+                    <a href="#" class="underline hover:text-red-700">(Verify Email Address)</a>
+                </p>
+            </div>
+        </header>
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+            <!-- Sidebar -->
+            <aside class="col-span-1 space-y-4">
+                <ul>
+                    <li><a href="ProfileDashboard.html" class="block text-lg font-medium text-gray-700 hover:text-red-500 mb-2 underline decoration-red-500     ">Dashboard</a></li>
+                    <li><a href="#" class="block text-lg font-medium text-gray-700 hover:text-red-500 mb-2">Orders</a></li>
+                    <li><a href="#" class="block text-lg font-medium text-gray-700 hover:text-red-500 mb-2">Wishlists</a></li>
+                    <li><a href="#" class="block text-lg font-medium text-gray-700 hover:text-red-500 mb-2">Product Reviews</a></li>
+                    <li><a href="#" class="block text-lg font-medium text-gray-700 hover:text-red-500 mb-7">Help Center</a></li>
+                    <li><a href="Landing.html" class="block text-lg font-medium text-gray-700 hover:text-red-500 mb-2">Log Out</a></li>
+                    <li><a href="ProfileAccountInfo.html" class="block text-lg font-medium text-gray-700 hover:text-red-500">Account Info</a></li>
+                </ul>
+            </aside>
+
+            <!-- Wishlist and Recent Orders Sections (Side by Side) -->
+            <div class="col-span-3 flex space-x-6">
+                <!-- Wishlist Section -->
+                <section class="flex-1 bg-white shadow rounded-lg p-6">
+                    <h2 class="text-2xl font-semibold text-gray-950">My Wishlist</h2>
+                    <div class="mt-4">
+                        <p class="text-gray-500">You don't have any items in your wishlist yet.</p>
+                    </div>
+                </section>
+
+                <!-- Recent Orders Section -->
+                <section class="flex-1 bg-white shadow rounded-lg p-6">
+                    <h2 class="text-2xl font-semibold text-gray-950">Recent Orders</h2>
+                    <div class="mt-4">
+                        <p class="text-gray-500">You haven't made any purchases yet.</p>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const ecuMenuButton = document.getElementById('ecuMenuButton');
+        const ecuDropdown = document.getElementById('ecuDropdown');
+      
+        ecuMenuButton.addEventListener('click', () => {
+          if (ecuDropdown.classList.contains('hidden')) {
+            ecuDropdown.classList.remove('hidden', 'opacity-0', 'scale-95');
+            ecuDropdown.classList.add('opacity-100', 'scale-100');
+          } else {
+            ecuDropdown.classList.add('opacity-0', 'scale-95');
+            ecuDropdown.classList.remove('opacity-100', 'scale-100');
+            setTimeout(() => ecuDropdown.classList.add('hidden'), 300); // Wait for animation to complete
+          }
+        });
+      
+        document.addEventListener('click', (e) => {
+          if (!ecuMenuButton.contains(e.target) && !ecuDropdown.contains(e.target)) {
+            ecuDropdown.classList.add('opacity-0', 'scale-95');
+            ecuDropdown.classList.remove('opacity-100', 'scale-100');
+            setTimeout(() => ecuDropdown.classList.add('hidden'), 300);
+          }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  z-index: 1000;
+}
+
+#notification {
+  z-index: 50;
+  transform: translateY(-10px);
+}
+
+#notification.opacity-0 {
+  opacity: 0;
+  transform: translateY(-20px);
+}
+
+#notification.opacity-100 {
+  opacity: 1;
+  transform: translateY(0);
+}
